@@ -1,0 +1,35 @@
+# Alexei Mikhailov
+
+> Lead iOS Engineer in Belgrade, 10+ years of native iOS in Swift, UIKit and SwiftUI. Works remotely in EU time zones.
+
+## Pages
+
+- [Alexei Mikhailov | Lead iOS Engineer](https://mikhailoval.github.io/portfolio/ios/): Alexei Mikhailov, Lead iOS Engineer in Belgrade. 10+ years of native Swift, UIKit and SwiftUI: architecture, design systems and weekly releases.
+- [Alexei Mikhailov | Lead iOS Engineer · FinTech & Web3](https://mikhailoval.github.io/portfolio/ios/fintech/): Alexei Mikhailov, Lead iOS Engineer in Belgrade. 10+ years in iOS: fintech and Web3 apps, KYC/KYB onboarding, 99.9% crash-free sessions.
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/mikhailoval/)
+- [CV (PDF)](https://mikhailoval.github.io/portfolio/assets/alexei-mikhailov-cv.pdf)
+
+## Questions and answers
+
+### Which apps have you worked on?
+
+Lionsoul Global, MILE·ON·AIR, SORA Wallet with Polkaswap, SynqMonkeys and Cordis.
+
+### How do you use AI at work?
+
+Every day, for research, implementation and workflow automation. I check its output against the codebase, the tests and the product before it gets near production.
+
+### Do you work remotely?
+
+Yes. I work remotely from Belgrade, in EU time zones.
+
+### What fintech apps have you built?
+
+At Lionsoul I owned iOS for a digital-asset investment app, from the first product stage through the App Store launch. At Soramitsu I added iOS flows to SORA Wallet and Polkaswap.
+
+### How do you handle security and stability?
+
+The Lionsoul app passed pen tests by external specialists from PwC and reached 99.9% crash-free sessions in Sentry.
