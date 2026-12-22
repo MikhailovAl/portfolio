@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alexei Mikhailov | Senior iOS Engineer · iGaming</title>
+  <meta name="description" content="Alexei Mikhailov, iOS engineer in Belgrade. 30+ gaming apps shipped to the App Store, nine subscription apps built, and four and a half years leading iOS in fintech.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <meta name="theme-color" content="#e9e2c6">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alexei Mikhailov">
+  <meta property="og:title" content="Alexei Mikhailov · iGaming iOS portfolio">
+  <meta property="og:description" content="30+ gaming apps shipped, 10+ years of native iOS">
+  <meta property="og:url" content="https://mikhailoval.github.io/portfolio/ios/igaming/">
+  <meta name="twitter:card" content="summary">
+  <meta name="author" content="Alexei Mikhailov">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    /* Mountain haze: palette taken from the LinkedIn banner photo.
+       haze #ddd6bd → #e9e2c6 → #ece6cf · slate #3f4d59 · deep slate #2f3c47 · rust #8a5a43 */
+    :root{--haze0:#ddd6bd;--haze1:#e9e2c6;--haze2:#ece6cf;--ink:#3f4d59;--deep:#2f3c47;--rust:#8a5a43;--muted:rgba(63,77,89,.8);--soft:rgba(63,77,89,.58);--line:rgba(63,77,89,.2);--serif:"Fraunces",Georgia,serif;--sans:"IBM Plex Sans",system-ui,sans-serif;--peaks:url("../../assets/mountains.jpg")}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;background:var(--haze2)}
+    body{margin:0;overflow-x:hidden;color:var(--ink);font:400 16px/1.6 var(--sans);background:linear-gradient(var(--haze0) 0,var(--haze1) 1100px,var(--haze2) 3200px,var(--haze2) 100%);-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink)}
+    h1 em,h2 em,h2 span,h3 em{font-style:italic;color:var(--deep)}
+    img{max-width:100%}
+
+    /* Small caps kicker, the voice of the banner */
+    .caps,.cap,.kicker,.case-copy>span:first-child,.case-meta,.num,.row>span,.agent-evidence-label,.agent-flow-label,.one-more-kicker,.system-intro strong,.delivery-context span,.tag,.link,.site-footer,nav{font-family:var(--sans);font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+
+    nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(20px,4vw,56px);font-size:12px;color:var(--ink);background:rgba(229,222,196,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav a{text-decoration:none}
+    nav>a{color:var(--rust);text-transform:none;letter-spacing:.06em;font-size:15px}
+    .navlinks{display:flex;gap:30px}.navlinks a{color:var(--muted);transition:color .2s}.navlinks a:hover{color:var(--rust)}
+
+    main{width:min(1200px,calc(100% - 48px));margin:0 auto}
+    .section{position:relative;padding:clamp(56px,8vw,112px) 0 0}
+    .cap{display:flex;justify-content:space-between;gap:16px;padding:0 0 18px;margin-bottom:clamp(28px,4vw,48px);border-bottom:1px solid var(--line);font-size:12px;color:var(--rust)}
+    .cap span:last-child{display:none}
+
+    /* Hero: text on the sky, the range rising underneath */
+    .hero-band{position:relative;width:100vw;margin-left:calc(50% - 50vw);padding:clamp(64px,9vw,120px) 0 0;overflow:hidden}
+    .hero-glow{position:absolute;left:-6vw;top:-140px;width:min(1100px,110vw);height:620px;background:radial-gradient(closest-side,rgba(244,238,214,.75),rgba(244,238,214,0));pointer-events:none}
+    .hero-peaks{position:absolute;left:0;right:0;bottom:0;height:clamp(300px,34vw,500px);background:var(--peaks) 58% 100%/cover no-repeat;-webkit-mask-image:linear-gradient(transparent 0,#000 46%,#000 82%,transparent 100%);mask-image:linear-gradient(transparent 0,#000 46%,#000 82%,transparent 100%);pointer-events:none}
+    .hero{position:relative;width:min(1200px,calc(100% - 48px));margin:0 auto}
+    .hero .cap{border:0;padding:0;margin:0 0 26px;font-size:clamp(12px,1.2vw,15px);justify-content:flex-start;flex-wrap:wrap;gap:0}
+    .hero .cap i{font-style:normal;color:rgba(63,77,89,.45);padding:0 .6em}
+    .hero .cap .cap-sub{color:var(--muted)}
+    .hero h1{max-width:1000px;margin:0;font-size:clamp(46px,7.6vw,108px);line-height:1.02;letter-spacing:-.018em}
+    .hero-bottom{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:end;margin-top:clamp(32px,4vw,52px)}
+    .hero p{margin:0;max-width:600px;font-family:var(--serif);font-size:clamp(19px,1.9vw,24px);line-height:1.45;color:rgba(63,77,89,.86)}
+    .hero-meta{border-top:1px solid var(--line)}
+    .hero-meta div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+    .hero-meta span{color:var(--soft);font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:11.5px;padding-top:2px}
+    .hero-meta b{font-weight:500;color:var(--deep);text-align:right}
+    .hero-showcase{position:relative;width:min(1040px,calc(100% - 48px));display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,2.2vw,28px);align-items:center;margin:clamp(56px,7vw,96px) auto 0;padding-bottom:clamp(40px,5vw,72px)}
+    .hero-showcase img{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 26px rgba(47,60,71,.22));will-change:transform}
+    .hero-showcase img:nth-child(1){animation:floatA 6s ease-in-out infinite}.hero-showcase img:nth-child(2){animation:floatB 5.5s ease-in-out .3s infinite}.hero-showcase img:nth-child(3){animation:floatC 6.5s ease-in-out .6s infinite}.hero-showcase img:nth-child(4){animation:floatA 5.8s ease-in-out .9s infinite}.hero-showcase img:nth-child(5){animation:floatB 6.2s ease-in-out 1.2s infinite}
+    @keyframes floatA{0%,100%{transform:translateY(0) rotate(-.5deg)}50%{transform:translateY(-12px) rotate(.4deg)}}@keyframes floatB{0%,100%{transform:translateY(-6px)}50%{transform:translateY(8px)}}@keyframes floatC{0%,100%{transform:translateY(5px) rotate(.4deg)}50%{transform:translateY(-10px) rotate(-.4deg)}}
+    @media (prefers-reduced-motion:reduce){.hero-showcase img{animation:none!important}html{scroll-behavior:auto}}
+
+    /* Statement */
+    .statement p{max-width:1020px;margin:0;font-family:var(--serif);font-size:clamp(30px,4.4vw,58px);line-height:1.14;letter-spacing:-.012em}
+    .statement p span{font-style:italic;color:var(--deep)}
+
+    /* Cases */
+    .case{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,80px);align-items:center}
+    .case-copy{display:flex;flex-direction:column}
+    .case-copy>span:first-child{font-size:12px;color:var(--rust)}
+    .case h2{margin:14px 0 26px;font-size:clamp(44px,6vw,84px);line-height:1;letter-spacing:-.018em}
+    .case p{max-width:580px;margin:0 0 16px;color:var(--muted);font-size:17px}
+    .case p.case-note{padding-left:18px;border-left:1.5px solid var(--rust);font-family:var(--serif);font-style:italic;font-size:clamp(19px,1.8vw,22px);line-height:1.4;color:var(--deep);margin-bottom:22px}
+    .case-meta{max-width:580px;margin:18px 0 30px;padding-top:16px;border-top:1px solid var(--line);font-size:11.5px;line-height:1.9;color:var(--soft)}
+    .tags,.links{display:flex;gap:10px;flex-wrap:wrap}
+    .tag,.link{display:inline-block;padding:10px 18px;border:1px solid rgba(138,90,67,.5);border-radius:999px;font-size:12px;color:var(--rust);text-decoration:none;transition:background .2s,color .2s}
+    .tag:hover,.link:hover{background:var(--rust);color:var(--haze2)}
+
+    .delivery-context{display:grid;grid-template-columns:.8fr 1.2fr;margin:14px 0 8px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .delivery-context div{padding:18px 20px 18px 0}.delivery-context div+div{padding-left:20px;border-left:1px solid var(--line)}
+    .delivery-context span,.delivery-context strong{display:block}
+    .delivery-context span{margin-bottom:8px;font-size:11px;color:var(--rust)}
+    .delivery-context strong{font-size:15px;line-height:1.5;font-weight:400;color:var(--ink)}
+
+    .lionsoul-case{align-items:stretch}
+    .lionsoul-city{position:relative;min-height:560px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 28%);mask-image:linear-gradient(90deg,transparent 0,#000 28%)}
+    .lionsoul-city img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:52% center;opacity:.82;filter:sepia(.28) saturate(.7) contrast(.96);mix-blend-mode:multiply}
+
+    /* Big serif numbers */
+    .proof-metrics{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .proof-metric{padding:clamp(24px,3vw,40px) clamp(18px,2.4vw,32px) clamp(24px,3vw,36px)}
+    .proof-metric:first-child{padding-left:0}
+    .proof-metric+.proof-metric{border-left:1px solid var(--line)}
+    .proof-metric strong{display:block;margin-bottom:18px;font-family:var(--serif);font-weight:500;font-size:clamp(40px,5vw,72px);line-height:1;letter-spacing:-.02em;color:var(--ink)}
+    .production-proof>.proof-metrics .proof-metric:nth-child(2) strong,.synq-side .proof-metric:first-child strong{color:var(--rust)}
+    .proof-metric span{display:block;color:var(--muted);font-size:15px;line-height:1.45}
+    .proof-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+    .proof-card{padding:clamp(28px,3vw,40px) clamp(20px,2.6vw,36px) clamp(32px,3.4vw,44px);border-bottom:1px solid var(--line)}
+    .proof-card:nth-child(3n+1){padding-left:0}
+    .proof-card:not(:nth-child(3n+1)){border-left:1px solid var(--line)}
+    .num{font-size:11.5px;color:var(--rust)}
+    .proof-card h3{margin:34px 0 12px;font-size:clamp(23px,2.2vw,28px);line-height:1.15;letter-spacing:-.01em}
+    .proof-card p{margin:0;color:var(--muted);font-size:15.5px}
+
+    /* Design system */
+    .system-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(36px,5vw,60px)}
+    .system-intro h2{margin:0;font-size:clamp(40px,5.6vw,76px);line-height:1.03;letter-spacing:-.018em}
+    .system-intro p{margin:0;color:var(--muted);font-size:17px}
+    .system-intro strong{display:block;margin-bottom:14px;font-size:11.5px;color:var(--rust)}
+    .system-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+    .system-gallery figure,.agent-evidence figure{margin:0;padding:8px;background:rgba(255,252,240,.38);border:1px solid var(--line);border-radius:8px}
+    .system-gallery img,.agent-evidence img{display:block;width:100%;height:auto;border-radius:4px}
+
+    /* Phone galleries */
+    .sora .case,.mile .case{grid-template-columns:.85fr 1.15fr}
+    .sora-gallery,.mile-gallery{display:grid;gap:clamp(12px,1.8vw,22px);align-items:center;padding:48px clamp(8px,2vw,28px);background:radial-gradient(closest-side,rgba(246,241,222,.85),rgba(246,241,222,0))}
+    .sora-gallery{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .mile-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .device{position:relative;padding:4px;overflow:hidden;background:#26313a;border-radius:22px;box-shadow:0 20px 40px rgba(47,60,71,.2)}
+    .device:nth-child(odd){transform:translateY(-16px)}.device:nth-child(even){transform:translateY(16px)}
+    .device:before{content:'';position:absolute;z-index:2;top:9px;left:50%;transform:translateX(-50%);width:28%;height:8px;border-radius:999px;background:#1d262e}
+    .device img{display:block;width:100%;height:auto;border-radius:18px}
+
+    /* SynqMonkeys */
+    .synq-case{grid-template-columns:1.05fr .95fr;align-items:stretch;margin-bottom:clamp(8px,2vw,24px)}
+    .synq-side{display:flex;align-items:center}
+    .synq-side .proof-metrics{grid-template-columns:repeat(2,1fr);width:100%}
+    .synq-side .proof-metric:nth-child(odd){padding-left:0;border-left:0}
+    .synq-side .proof-metric:nth-child(n+3){border-top:1px solid var(--line)}
+    .synq-gallery{margin:clamp(28px,4vw,48px) 0 clamp(36px,5vw,60px)}
+    .synq-gallery .wide{grid-column:1/-1}
+    .synq-gallery-note{grid-column:1/-1;margin:2px 0 0;color:var(--soft);font-size:12.5px}
+
+    /* Index */
+    .row{display:grid;grid-template-columns:64px 1fr 1.2fr;gap:20px;padding:28px 0;border-bottom:1px solid var(--line);align-items:baseline}
+    .row:first-child{padding-top:4px}
+    .row>span{font-size:12px;color:var(--rust)}
+    .row h3{margin:0;font-size:clamp(28px,3.4vw,44px);line-height:1.05;letter-spacing:-.015em}
+    .row p{margin:0;color:var(--muted);font-size:16.5px}
+
+    /* Studio */
+    .studio h2,.life-intro h2{max-width:900px;margin:0 0 24px;font-size:clamp(40px,5.6vw,76px);line-height:1.03;letter-spacing:-.018em}
+    .studio-intro{max-width:720px;margin:0 0 clamp(36px,5vw,56px);color:var(--muted);font-size:18px}
+    .studio-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .studio-stat{padding:32px clamp(18px,2.6vw,34px) 36px}
+    .studio-stat:first-child{padding-left:0}
+    .studio-stat+.studio-stat{border-left:1px solid var(--line)}
+    .studio-stat strong,.fact strong{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(44px,5.4vw,76px);line-height:1;letter-spacing:-.02em;color:var(--ink)}
+    .studio-stat:nth-child(2) strong,.fact:first-child strong{color:var(--rust)}
+    .studio-stat b{display:block;margin:28px 0 8px;font-weight:500;font-size:17px;color:var(--deep)}
+    .studio-stat p{margin:0;color:var(--muted);font-size:15.5px}
+
+    /* About */
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
+    .portrait{width:100%;max-width:420px;aspect-ratio:4/5;margin:0 auto;overflow:hidden;border-radius:999px 999px 10px 10px/440px 440px 10px 10px}
+    .portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 42%;filter:sepia(.12) saturate(.85)}
+    .bio h2{margin:0 0 28px;font-size:clamp(42px,5.4vw,76px);line-height:1.02;letter-spacing:-.018em}
+    .bio p{margin:0;max-width:620px;color:var(--muted);font-family:var(--serif);font-size:clamp(19px,1.8vw,22px);line-height:1.5}
+    .bio ul{padding:0;list-style:none;margin:36px 0 0;border-bottom:1px solid var(--line)}
+    .bio li{padding:12px 0;border-top:1px solid var(--line);font-size:16px}
+
+    /* Life */
+    .life-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(16px,2.4vw,32px)}
+    .life-card img{display:block;width:100%;height:560px;object-fit:cover;object-position:center;border-radius:6px;filter:sepia(.1) saturate(.9)}
+    .life-card:first-child img{object-position:center 32%}
+    .life-copy{padding:20px 0 0}
+    .life-copy b{display:block;margin-bottom:6px;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.2;color:var(--deep)}
+    .life-copy p{margin:0;color:var(--muted)}
+    .facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(36px,5vw,56px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .fact{padding:30px clamp(18px,2.6vw,34px) 32px}
+    .fact:first-child{padding-left:0}
+    .fact+.fact{border-left:1px solid var(--line)}
+    .fact strong{margin-bottom:16px;font-size:clamp(36px,4.4vw,60px)}
+    .fact span{color:var(--muted)}
+
+    /* One more thing */
+    .one-more{padding-top:clamp(24px,4vw,48px)}
+    .one-more-kicker{margin:0 0 clamp(28px,5vw,56px);font-size:12px;color:var(--rust)}
+    .one-more h2{margin:0;font-size:clamp(64px,11vw,156px);line-height:.95;letter-spacing:-.025em}
+    .one-more-intro{max-width:900px;margin:clamp(32px,5vw,56px) 0 0;font-family:var(--serif);font-size:clamp(24px,3vw,40px);line-height:1.25;color:var(--ink)}
+    .agent-evidence{margin:clamp(44px,6vw,72px) 0 0}
+    .agent-evidence-label,.agent-flow-label{display:flex;justify-content:space-between;gap:16px;margin-bottom:14px;font-size:11.5px;color:var(--soft)}
+    .agent-evidence-label span:first-child,.agent-flow-label span:first-child{color:var(--rust)}
+    .agent-evidence figure+figure{margin-top:14px}
+    .agent-evidence figcaption{padding:16px 8px 8px;color:var(--muted);font-size:15.5px}
+    .agent-evidence figcaption strong{color:var(--deep);font-weight:500}
+    .agent-flow{margin-top:clamp(48px,6vw,80px)}
+    .agent-proof{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .agent-proof-item{padding:28px clamp(18px,2.4vw,30px) 30px}
+    .agent-proof-item:nth-child(3n+1){padding-left:0}
+    .agent-proof-item:not(:nth-child(3n+1)){border-left:1px solid var(--line)}
+    .agent-proof-item:nth-child(n+4){border-top:1px solid var(--line)}
+    .agent-proof-item strong{display:block;margin-bottom:10px;font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.2vw,28px);line-height:1.15;color:var(--ink)}
+    .agent-proof-item strong span{margin-right:.35em;font-family:var(--sans);font-weight:500;font-size:.5em;letter-spacing:.14em;color:var(--rust);vertical-align:.28em}
+    .agent-proof-item p{margin:0;color:var(--muted);font-size:15px}
+
+    /* Contact and the range at the end of the page */
+    .contact h2{max-width:980px;margin:0;font-size:clamp(48px,8vw,112px);line-height:1;letter-spacing:-.022em}
+    .contact-principle{margin:28px 0 44px;font-family:var(--serif);font-size:clamp(22px,2.6vw,32px);line-height:1.3;color:var(--ink)}
+    .contact-principle span{font-style:italic;color:var(--rust)}
+    .link{padding:14px 24px;font-size:13px}
+    .alt-version{margin:36px 0 0}.alt-version a{font-family:var(--sans);font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:11.5px;color:var(--soft);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:4px;transition:color .2s,border-color .2s}.alt-version a:hover{color:var(--rust);border-color:var(--rust)}
+    .site-footer{position:relative;display:flex;align-items:flex-end;justify-content:flex-end;width:100vw;height:clamp(300px,36vw,520px);margin:clamp(24px,4vw,48px) 0 0 calc(50% - 50vw);padding:0 clamp(20px,5vw,80px) clamp(24px,3vw,44px);font-size:12px;color:rgba(255,255,255,.92);text-shadow:0 1px 8px rgba(0,0,0,.35)}
+    .site-footer:before{content:'';position:absolute;inset:0;z-index:-1;background:var(--peaks) 58% 100%/cover no-repeat;-webkit-mask-image:linear-gradient(transparent 0,#000 44%);mask-image:linear-gradient(transparent 0,#000 44%)}
+    main{position:relative;z-index:0}
+
+    @media (max-width:900px){
+      .synq-case{grid-template-columns:1fr}
+      .synq-side .proof-metrics{border-top:1px solid var(--line)}
+    }
+    @media (max-width:760px){
+      body{font-size:15.5px}
+      main{width:calc(100% - 40px)}
+      .navlinks{display:none}
+      .hero{width:calc(100% - 40px)}
+      .hero-bottom,.case,.sora .case,.mile .case,.about,.system-intro,.life-grid,.delivery-context,.lionsoul-case{grid-template-columns:1fr}
+      .system-gallery{gap:8px}.system-gallery figure{padding:4px;border-radius:6px}
+      .hero-showcase{width:calc(100% - 40px);grid-template-columns:repeat(3,1fr);gap:12px}
+      .hero .cap i{display:none}.hero .cap .cap-sub{flex-basis:100%;margin-top:4px}
+      .hero-showcase{display:flex;flex-wrap:wrap;justify-content:center}.hero-showcase img{width:calc((100% - 24px)/3)}
+      .delivery-context div{padding:16px 0}.delivery-context div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+      .lionsoul-city{min-height:320px;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 30%);mask-image:linear-gradient(180deg,transparent 0,#000 30%)}
+      .proof-metrics{grid-template-columns:repeat(2,1fr)}
+      .proof-metric:nth-child(odd){padding-left:0;border-left:0}
+      .proof-metric:nth-child(n+3){border-top:1px solid var(--line)}
+      .proof-grid,.studio-grid,.facts,.agent-proof{grid-template-columns:1fr}
+      .proof-card,.studio-stat,.fact,.agent-proof-item{padding-left:0!important;padding-right:0;border-left:0!important}
+      .studio-stat+.studio-stat,.fact+.fact,.agent-proof-item+.agent-proof-item{border-top:1px solid var(--line)}
+      .proof-card h3{margin-top:22px}
+      .sora-gallery,.mile-gallery{grid-template-columns:repeat(2,minmax(0,1fr));padding:28px 6px}
+      .device:nth-child(n){transform:none}
+      .row{grid-template-columns:40px 1fr;gap:6px 14px}.row p{grid-column:2}
+      .portrait{max-width:300px}
+      .life-card img{height:auto;aspect-ratio:4/3}
+      .agent-evidence-label,.agent-flow-label{flex-direction:column;gap:6px}
+    }
+    /* iGaming page */
+    .hero-showcase.games img{border-radius:clamp(14px,1.8vw,26px);border:4px solid #26313a;aspect-ratio:9/19.5;object-fit:cover;filter:none;box-shadow:0 20px 40px rgba(47,60,71,.28)}
+    .icons{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(20px,2.6vw,36px) clamp(14px,2.2vw,30px);margin:0;padding:0;list-style:none}
+    .icons.eight{grid-template-columns:repeat(3,1fr)}
+    .icons img{display:block;width:100%;max-width:150px;height:auto;aspect-ratio:1;border-radius:22.5%;box-shadow:0 12px 24px rgba(47,60,71,.16)}
+    .icons b{display:block;margin-top:14px;font-weight:500;font-size:16px;line-height:1.3;color:var(--deep)}
+    .icons span{display:block;margin-top:2px;font-size:14px;line-height:1.4;color:var(--muted)}
+    .apps{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center;margin-top:clamp(36px,5vw,60px)}
+    .apps .icons.eight img{max-width:104px}.apps .icons b{font-size:15px}.apps .icons span{font-size:13.5px}
+    .svc{display:grid;grid-template-columns:repeat(8,1fr);gap:clamp(18px,2.4vw,32px);margin:clamp(36px,5vw,60px) 0 0;padding:0;list-style:none}
+    .svc img{display:block;width:100%;max-width:76px;height:auto;aspect-ratio:1;border-radius:22.5%;background:#fff;box-shadow:0 10px 20px rgba(47,60,71,.12)}
+    .svc img[src*=facebook]{box-sizing:border-box;padding:9%}
+    .svc b{display:block;margin-top:12px;font-weight:500;font-size:15px;color:var(--deep)}
+    .svc span{display:block;margin-top:2px;font-size:13px;line-height:1.4;color:var(--muted)}
+    @media (max-width:760px){.svc{grid-template-columns:repeat(4,1fr);gap:20px 12px}.svc b{font-size:12.5px}.svc span{font-size:11.5px}}
+    .wide-note{max-width:720px;margin:clamp(24px,3vw,36px) 0 0;color:var(--soft);font-size:14px}
+    .contact h2 span{font-style:italic;color:var(--deep)}
+    @media (max-width:760px){.icons{grid-template-columns:repeat(2,1fr)}.icons.eight{grid-template-columns:repeat(3,1fr)}.apps .mile-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.apps .icons b{font-size:13px}.apps .icons span{font-size:12px}.apps{grid-template-columns:1fr}.icons b{font-size:14px}.icons span{font-size:13px}.hero-showcase.games img{border-width:3px}}
+  </style>
+</head>
+<body>
+  <nav><a href="#top">Alexei Mikhailov</a><div class="navlinks"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+  <main id="top">
+    <section class="hero-band"><div class="hero-glow" aria-hidden="true"></div><div class="hero-peaks" aria-hidden="true"></div><div class="hero"><div class="cap"><span>Senior iOS Engineer</span><i aria-hidden="true">·</i><span class="cap-sub">iGaming · Subscriptions · FinTech</span><span></span></div><h1>I ship iOS apps for <em><span style="white-space:nowrap">real-money</span> gaming</em></h1><div class="hero-bottom"><p>Since 2023 I have shipped 30+ gaming apps to the App Store. In parallel I led iOS on a digital-asset investment product.</p><div class="hero-meta"><div><span>Focus</span><b>Senior IC / Lead</b></div><div><span>Stack</span><b>Swift · UIKit · SwiftUI · WKWebView</b></div><div><span>Availability</span><b>Remote · Belgrade · EU time zones</b></div></div></div></div><div class="hero-showcase games" aria-label="Screens from the games"><img src="../../assets/igaming/game-farm.jpg" alt="Farm Memories menu screen"><img src="../../assets/igaming/game-hangman.jpg" alt="Leprechaun's Hangman menu screen"><img src="../../assets/igaming/game-aztec.jpg" alt="Aztec menu screen"><img src="../../assets/igaming/game-candy.jpg" alt="Candy Lov launch screen"><img src="../../assets/igaming/game-fruits.jpg" alt="Sweet Fruits shop screen"></div></section>
+    <section class="section production-proof"><div class="cap"><span>In numbers</span><span></span></div><div class="proof-metrics"><div class="proof-metric"><strong>30+</strong><span>Gaming apps shipped to the App Store</span></div><div class="proof-metric"><strong>9</strong><span>Subscription apps built, from VPN to AI products</span></div><div class="proof-metric"><strong>10+</strong><span>Years of native iOS</span></div><div class="proof-metric"><strong>99.9%</strong><span>Crash-free sessions on a fintech app at peak</span></div></div></section>
+    <section class="section" id="work"><div class="cap"><span>Games</span><span></span></div><div class="system-intro"><h2>Small games, <em>finished</em> to the last screen</h2><p>I wrote the games in UIKit, without a game engine. Each one has its own mechanic and art, plus the screens players expect around it: levels, rules, pause, results, settings.</p></div><ul class="icons"><li><img src="../../assets/igaming/icon-aztec.jpg" width="320" height="320" loading="lazy" alt="Aztec app icon"><b>Aztec</b><span>Drag-and-drop puzzle, bonus wheel</span></li><li><img src="../../assets/igaming/icon-fruits.jpg" width="320" height="320" loading="lazy" alt="Sweet Fruits app icon"><b>Sweet Fruits</b><span>Match-3, shop, bonus wheel</span></li><li><img src="../../assets/igaming/icon-candy.jpg" width="320" height="320" loading="lazy" alt="Candy Lov app icon"><b>Candy Lov</b><span>Colour sorting against the clock</span></li><li><img src="../../assets/igaming/icon-hangman.jpg" width="320" height="320" loading="lazy" alt="Leprechaun's Hangman app icon"><b>Leprechaun's Hangman</b><span>Campaign and achievements</span></li><li><img src="../../assets/igaming/icon-treasure.jpg" width="320" height="320" loading="lazy" alt="Leprechaun's Treasure app icon"><b>Leprechaun's Treasure</b><span>Find the pair, double your win</span></li><li><img src="../../assets/igaming/icon-farm.jpg" width="320" height="320" loading="lazy" alt="Farm Memories app icon"><b>Farm Memories</b><span>Memory with drag and drop</span></li><li><img src="../../assets/igaming/icon-olimp.jpg" width="320" height="320" loading="lazy" alt="Olimp Logics app icon"><b>Olimp Logics</b><span>Find the pair</span></li><li><img src="../../assets/igaming/icon-sapper.jpg" width="320" height="320" loading="lazy" alt="Leprechaun Sapper app icon"><b>Leprechaun Sapper</b><span>Open the tiles, avoid the bombs</span></li><li><img src="../../assets/igaming/icon-desert.jpg" width="320" height="320" loading="lazy" alt="Desert Mysteries app icon"><b>Desert Mysteries</b><span>Hidden objects against the clock</span></li><li><img src="../../assets/igaming/icon-pharaoh.jpg" width="320" height="320" loading="lazy" alt="Pharaoh Dreams app icon"><b>Pharaoh Dreams</b><span>Tile board game</span></li></ul><p class="wide-note">Ten of the 30+ games.</p></section>
+    <section class="section production-proof"><div class="cap"><span>What the games are made of</span><span></span></div><div class="proof-grid"><article class="proof-card"><span class="num">01 / MECHANICS</span><h3>Seven kinds of play</h3><p>Match-3, find-the-pair, hangman, colour sorting, hidden objects, a minesweeper-style board and drag-and-drop puzzles, with touch handling and animation in plain UIKit.</p></article><article class="proof-card"><span class="num">02 / BONUS</span><h3>Wheels and double-or-nothing</h3><p>Bonus wheels, a round where you can double your win, and shops that take game coins.</p></article><article class="proof-card"><span class="num">03 / PROGRESS</span><h3>Levels and achievements</h3><p>Level maps, timers, a campaign and rewards, with progress saved on the device.</p></article></div></section>
+    <section class="section"><div class="cap"><span>Architecture</span><span></span></div><div class="system-intro"><h2>One native shell for <em>web gaming</em> products</h2><p>Many gaming products live on the web. I designed a Swift shell that brings them to the iPhone and takes care of the parts a browser tab cannot.</p></div><div class="agent-proof"><div class="agent-proof-item"><strong><span>01</span> Launch</strong><p>The app reads its configuration from Firestore, so content and links change without a new build.</p></div><div class="agent-proof-item"><strong><span>02</span> Consent</strong><p>It asks for tracking permission and respects a refusal: without consent the advertising ID stays empty.</p></div><div class="agent-proof-item"><strong><span>03</span> Attribution</strong><p>AppsFlyer and the Facebook SDK record the install. The AppsFlyer ID goes to the web product, so it can match a player to a campaign.</p></div><div class="agent-proof-item"><strong><span>04</span> Web view</strong><p>A WKWebView set up for gaming pages: rotation, saved session, video and native controls. More on it below.</p></div><div class="agent-proof-item"><strong><span>05</span> iPad</strong><p>Several games also run on iPad, from the same project as the iPhone version.</p></div><div class="agent-proof-item"><strong><span>06</span> Push</strong><p>OneSignal with a notification service extension for rich notifications.</p></div><div class="agent-proof-item"><strong><span>07</span> Reuse</strong><p>A new app starts from the same shell. The repeated steps are automated.</p></div><div class="agent-proof-item"><strong><span>08</span> Release</strong><p>I took each app through App Store review.</p></div><div class="agent-proof-item"><strong><span>09</span> Support</strong><p>After the release I supported the apps and shipped updates.</p></div></div></section>
+    <section class="section"><div class="cap"><span>Inside the web view</span><span></span></div><div class="system-intro"><h2>A web view that <em>feels native</em></h2><p>A web game should not feel like a browser tab. I worked through what happens when the player turns the phone, closes the app or starts a video.</p></div><div class="proof-grid" style="margin-top:clamp(36px,5vw,60px)"><article class="proof-card"><span class="num">01 / ROTATION</span><h3>Turns with the phone</h3><p>The shell reads the accelerometer and turns the game to landscape on either side, then back to portrait.</p></article><article class="proof-card"><span class="num">02 / LAYOUT</span><h3>The bar adapts</h3><p>The native bar changes its height for landscape and for iPhones with a notch, so the game keeps the space.</p></article><article class="proof-card"><span class="num">03 / SESSION</span><h3>Picks up where you left</h3><p>Cookies and the last address are saved as the player moves around, and restored at the next launch.</p></article><article class="proof-card"><span class="num">04 / NAVIGATION</span><h3>Back, home and swipes</h3><p>Native back and home buttons, edge swipes through the history and link previews.</p></article><article class="proof-card"><span class="num">05 / VIDEO</span><h3>Video stays in the page</h3><p>Inline playback, picture in picture and AirPlay.</p></article><article class="proof-card"><span class="num">06 / CONTROL</span><h3>Changed from the server</h3><p>The address and the native bar are set by configuration, without an App Store update.</p></article></div></section>
+    <section class="section"><div class="cap"><span>Services</span><span></span></div><div class="system-intro"><h2>The <em>services</em> behind the apps</h2><p>Remote settings, push notifications, attribution, payments and generation. I have connected each of these services in my own apps.</p></div><ul class="svc"><li><img src="../../assets/igaming/svc-firebase.png" width="200" height="200" loading="lazy" alt="Firebase logo"><b>Firebase</b><span>Flags, push, data</span></li><li><img src="../../assets/igaming/svc-adapty.png" width="200" height="200" loading="lazy" alt="Adapty logo"><b>Adapty</b><span>Paywalls</span></li><li><img src="../../assets/igaming/svc-appsflyer.png" width="200" height="200" loading="lazy" alt="AppsFlyer logo"><b>AppsFlyer</b><span>Attribution</span></li><li><img src="../../assets/igaming/svc-facebook.png" width="200" height="200" loading="lazy" alt="Facebook SDK logo"><b>Facebook SDK</b><span>Ad events</span></li><li><img src="../../assets/igaming/svc-onesignal.png" width="200" height="200" loading="lazy" alt="OneSignal logo"><b>OneSignal</b><span>Push</span></li><li><img src="../../assets/igaming/svc-apphud.png" width="200" height="200" loading="lazy" alt="Apphud logo"><b>Apphud</b><span>Subscriptions</span></li><li><img src="../../assets/igaming/svc-amplitude.png" width="200" height="200" loading="lazy" alt="Amplitude logo"><b>Amplitude</b><span>Analytics</span></li><li><img src="../../assets/igaming/svc-runware.png" width="200" height="200" loading="lazy" alt="Runware logo"><b>Runware</b><span>Images and text</span></li></ul><div class="proof-grid" style="margin-top:clamp(36px,5vw,60px)"><article class="proof-card"><span class="num">01 / FIREBASE REMOTE CONFIG</span><h3>Onboarding and paywalls by flag</h3><p>Feature flags decide which onboarding and paywall a user sees, without a new release. If the network fails, the app uses its default.</p></article><article class="proof-card"><span class="num">02 / FIREBASE CLOUD MESSAGING</span><h3>Push notifications</h3><p>Games are connected to Firebase Cloud Messaging and OneSignal, with an extension for rich notifications.</p></article><article class="proof-card"><span class="num">03 / CLOUD FIRESTORE</span><h3>Content without an update</h3><p>The gaming shell reads its settings from Firestore at launch.</p></article></div></section>
+    <section class="section mile"><div class="cap"><span>Subscription apps</span><span></span></div><div class="system-intro"><h2>Products built around <em>subscriptions</em></h2><p>I built nine subscription apps from scratch, some with a backend, and took subscription apps to the App Store. They taught me the part gaming teams care about: how an install turns into a paying user, and how to count it correctly.</p></div><div class="apps"><ul class="icons eight"><li><img src="../../assets/igaming/icon-yuzu.jpg" width="320" height="320" loading="lazy" alt="Yuzu app icon"><b>Yuzu</b><span>VPN, speed test</span></li><li><img src="../../assets/igaming/icon-vpn.jpg" width="320" height="320" loading="lazy" alt="VPN VIP app icon"><b>VPN VIP</b><span>VPN in SwiftUI</span></li><li><img src="../../assets/igaming/icon-2fa.jpg" width="320" height="320" loading="lazy" alt="2FA app icon"><b>2FA</b><span>Widget, Apple Watch</span></li><li><img src="../../assets/igaming/icon-pdf.jpg" width="320" height="320" loading="lazy" alt="PDF scanner app icon"><b>PDF scanner</b><span>Scan, OCR, edit</span></li><li><img src="../../assets/igaming/icon-chat.jpg" width="320" height="320" loading="lazy" alt="AI Chat app icon"><b>AI Chat</b><span>Chat with files</span></li><li><img src="../../assets/igaming/icon-notes.jpg" width="320" height="320" loading="lazy" alt="AI Notetaker app icon"><b>AI Notetaker</b><span>Audio to summary</span></li><li><img src="../../assets/igaming/icon-tattoo.jpg" width="320" height="320" loading="lazy" alt="AI Tattoo app icon"><b>AI Tattoo</b><span>Image generation</span></li><li><img src="../../assets/igaming/icon-girlfriend.jpg" width="320" height="320" loading="lazy" alt="AI Girlfriend app icon"><b>AI Girlfriend</b><span>Chat, photos, in-app currency</span></li><li><img src="../../assets/igaming/icon-pet.jpg" width="320" height="320" loading="lazy" alt="Pet Passport app icon"><b>Pet Passport</b><span>Care and documents</span></li></ul><div class="mile-gallery" aria-label="Pet Passport screens"><div class="device"><img src="../../assets/igaming/pet-home.jpg" alt="Pet Passport home screen with pets and reminders"></div><div class="device"><img src="../../assets/igaming/pet-care.jpg" alt="Pet Passport care schedule"></div><div class="device"><img src="../../assets/igaming/pet-paywall-weekly.jpg" alt="Pet Passport paywall with weekly and yearly plans"></div></div></div></section>
+    <section class="section"><div class="cap"><span>Beyond the phone</span><span></span></div><div class="system-intro"><h2>One app on the <em>wrist</em> and the desktop</h2><p>A sign-in code is needed for a few seconds, often when the phone is in a pocket. So I took the 2FA app to the other Apple screens.</p></div><div class="proof-grid" style="margin-top:clamp(36px,5vw,60px)"><article class="proof-card"><span class="num">01 / APPLE WATCH</span><h3>Codes on the watch</h3><p>A SwiftUI app for Apple Watch that I built and supported. Accounts arrive from the iPhone over WatchConnectivity, and the watch calculates the codes itself.</p></article><article class="proof-card"><span class="num">02 / WIDGET</span><h3>A code on the Home Screen</h3><p>You pick the account in the widget settings. The widget prepares the next codes ahead of time, so the current one is always on screen.</p></article><article class="proof-card"><span class="num">03 / MAC</span><h3>The widget on a Mac</h3><p>The same widget can sit on the Mac desktop through iPhone widgets in macOS, next to the sign-in form.</p></article></div></section>
+    <section class="section production-proof"><div class="cap"><span>Under the paywall</span><span></span></div><div class="proof-grid"><article class="proof-card"><span class="num">01 / ADAPTY</span><h3>Paywalls change without a release</h3><p>I have worked with Adapty a lot. My shared core loads its paywalls and onboarding ahead of time, handles purchase and restore, and runs in most of the apps.</p></article><article class="proof-card"><span class="num">02 / PAYMENTS</span><h3>The server has the last word</h3><p>In AI Girlfriend, the backend verifies each StoreKit 2 transaction before it credits anything. An interrupted purchase is credited once, on the next launch.</p></article><article class="proof-card"><span class="num">03 / ATTRIBUTION</span><h3>Installs linked to revenue</h3><p>AppsFlyer IDs go into Adapty, so marketing sees which campaign brought a subscriber.</p></article><article class="proof-card"><span class="num">04 / NETWORK</span><h3>VPN on IKEv2</h3><p>A connection state machine on NetworkExtension, with server search, ping and safe switching between servers.</p></article><article class="proof-card"><span class="num">05 / BACKEND</span><h3>Node.js and FastAPI</h3><p>Backends for the AI apps, with rate limits, idempotent requests and a hard cap on spending.</p></article><article class="proof-card"><span class="num">06 / TESTS</span><h3>900+ automated tests</h3><p>Unit, snapshot and UI tests in the iOS projects. A second suite covers the backends.</p></article></div></section>
+    <section class="section"><div class="cap"><span>Design and AI</span><span></span></div><div class="system-intro"><h2>From a <em>Figma</em> file to AI inside the app</h2><p>I build custom interfaces from the design and connect the models that work behind them.</p></div><div class="proof-grid" style="margin-top:clamp(36px,5vw,60px)"><article class="proof-card"><span class="num">01 / INTERFACE</span><h3>Custom screens and motion</h3><p>I turn Figma designs into custom components and add animation with Core Animation and Lottie.</p></article><article class="proof-card"><span class="num">02 / GENERATION</span><h3>Images and text on request</h3><p>In AI Girlfriend, my backend gets photos and chat replies from models on Runware and keeps the cost under a limit.</p></article><article class="proof-card"><span class="num">03 / MACHINE LEARNING</span><h3>Poisonous or not</h3><p>I set up a machine learning model that identifies the type of a mushroom and tells whether it is poisonous.</p></article></div></section>
+    <section class="section production-proof"><div class="cap"><span>Automation</span><span></span></div><div class="system-intro"><h2>I write <em>skills</em> for the routine</h2><p>A skill is an instruction set that an AI agent follows step by step. I use ready-made ones and write my own for work that repeats from app to app.</p></div><div class="proof-grid" style="margin-top:clamp(36px,5vw,60px)"><article class="proof-card"><span class="num">01 / MY OWN</span><h3>Subscriptions in a new app</h3><p>My skill adds the shared subscription core to an app, connects AppsFlyer when it is needed and goes through an acceptance checklist.</p></article><article class="proof-card"><span class="num">02 / ADAPTY</span><h3>Paywalls and onboarding</h3><p>With Adapty skills I integrate the SDK, build and edit paywall flows and review the screens before they go live.</p></article><article class="proof-card"><span class="num">03 / CONTROL</span><h3>I check the result</h3><p>The agent does the repeated steps. I review the code and test the app before release.</p></article></div></section>
+    <section class="section"><div class="cap"><span>Main job, 2022–2026</span><span></span></div><div class="case lionsoul-case"><div class="case-copy"><span>United Kingdom · Digital asset wealth management</span><h2>Lionsoul Global</h2><p class="case-note">Joined at the first product stage and owned iOS through the App Store launch.</p><p>Gaming and investing ask the same things of an app: verified users, protected money and releases on schedule. At Lionsoul I set the mobile architecture and built the investment journeys and the KYC/KYB onboarding.</p><p>We shipped every Tuesday. Keychain, biometrics, certificate pinning and device-integrity checks protected client assets, and the app passed external pentests by PwC.</p><div class="case-meta">KYC/KYB · Security · Feature flags · A/B tests · Weekly releases</div><div class="tags"><a class="tag" href="https://apps.apple.com/us/app/lionsoul/id6741591196" target="_blank" rel="noopener">App Store ↗</a></div></div><div class="lionsoul-city"><img src="../../assets/lionsoul-london-city.png" loading="lazy" alt="London financial district architecture"></div></div></section>
+    <section class="section" id="about"><div class="cap"><span>About me</span><span>Engineer inside a product team</span></div><div class="about"><div class="portrait"><img src="../../assets/aleksei-avatar.jpg" alt="Portrait of Alexei Mikhailov"></div><div class="bio"><h2>I own what ships</h2><p>I use AI every day for research, implementation and workflow automation. I check its output against the codebase, the tests and the product before it gets near production.</p><ul><li>10+ years in iOS development</li><li>MSc in Applied Mathematics and Informatics · Cryptography olympiad prize-winner</li><li>iOS Native · Swift · Mobile architecture</li><li>iGaming · FinTech · Consumer products</li><li>Lead roles and senior individual contribution</li></ul></div></div></section>
+    <section class="section" id="contact"><div class="cap"><span>Contact</span><span>Available across Europe</span></div><div class="contact"><h2>Let's build the next <span>gaming product</span></h2><p class="contact-principle"><span>I use AI every day</span> and own what ships</p><div class="links"><a class="link" href="https://www.linkedin.com/in/mikhailoval/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="link" href="mailto:olimpiada148@gmail.com">Email ↗</a><a class="link" href="https://t.me/mikhailov_al" target="_blank" rel="noopener">Telegram ↗</a><a class="link" href="../../assets/alexei-mikhailov-cv-igaming.pdf" download="Alexei Mikhailov CV.pdf">CV ↓</a></div><p class="alt-version"><a href="../">General iOS portfolio →</a></p></div></section>
+    <footer class="site-footer">© 2026 Alexei Mikhailov</footer>
+  </main>
+</body>
+</html>
