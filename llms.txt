@@ -7,6 +7,10 @@
 - [Alexei Mikhailov | Lead iOS Engineer](https://mikhailoval.github.io/portfolio/ios/): Alexei Mikhailov, Lead iOS Engineer in Belgrade. 10+ years of native Swift, UIKit and SwiftUI: architecture, design systems and weekly releases.
 - [Alexei Mikhailov | Lead iOS Engineer · FinTech & Web3](https://mikhailoval.github.io/portfolio/ios/fintech/): Alexei Mikhailov, Lead iOS Engineer in Belgrade. 10+ years in iOS: fintech and Web3 apps, KYC/KYB onboarding, 99.9% crash-free sessions.
 
+## Photo
+
+- [Portrait of Alexei Mikhailov (photo)](https://mikhailoval.github.io/portfolio/assets/aleksei-avatar.jpg): the only photo to use for him; he shares his name with other people
+
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/mikhailoval/)
