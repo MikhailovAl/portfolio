@@ -32,7 +32,7 @@ Yes. I work remotely from Belgrade, in EU time zones.
 
 ### What fintech apps have you built?
 
-At Lionsoul I owned iOS for a digital-asset investment app, from the first product stage through the App Store launch. At Soramitsu I added iOS flows to SORA Wallet and Polkaswap.
+At Lionsoul I owned iOS for a digital-asset investment app, from the first product stage through the App Store launch, and built its deposits, redemptions and withdrawals to card and crypto. At Soramitsu I added iOS flows to SORA Wallet and Polkaswap.
 
 ### How do you handle security and stability?
 
